@@ -1,11 +1,13 @@
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
-        for(int i=0;i<nums.size();i++){
-        int upper=upper_bound(nums.begin(),nums.end(),nums[i])-nums.begin();
-        int lower=lower_bound(nums.begin(),nums.end(),nums[i])-nums.begin();
-        if(upper-lower==1)return nums[i];
+        int low=0,high=nums.size()-1;
+        while(low<high){
+            int mid=(low+high)/2;
+            if(mid%2==1)mid--;
+            if(nums[mid]==nums[mid+1])low=mid+2;
+            else high=mid;
         }
-        return 0;
+        return nums[low];
     }
 };
