@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/123Devasri/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0948-bag-of-tokens](https://github.com/123Devasri/LeetCode-Solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/123Devasri/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2348-number-of-zero-filled-subarrays](https://github.com/123Devasri/LeetCode-Solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3364-minimum-positive-sum-subarray](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3875-construct-uniform-parity-array-i](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Binary Search
 |  |
