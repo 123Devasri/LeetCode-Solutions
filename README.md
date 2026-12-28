@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3842-toggle-light-bulbs](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -626,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/123Devasri/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/123Devasri/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/123Devasri/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String Matching
 |  |
 | ------- |
